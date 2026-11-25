@@ -58,3 +58,4 @@
 /cat-hiding-zoomies.html
 /dog-cough-cold.html
 /myth-dog-circling-before-pooping.html
+/dog-destructive-chewing.html
