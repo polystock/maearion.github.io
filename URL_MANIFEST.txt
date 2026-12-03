@@ -60,3 +60,4 @@
 /dog-tear-staining.html
 /myth-dog-circling-before-pooping.html
 /dog-destructive-chewing.html
+/cat-vomiting.html
