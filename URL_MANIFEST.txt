@@ -57,5 +57,6 @@
 /cat-litter-indoor-environment.html
 /cat-hiding-zoomies.html
 /dog-cough-cold.html
+/dog-tear-staining.html
 /myth-dog-circling-before-pooping.html
 /dog-destructive-chewing.html
