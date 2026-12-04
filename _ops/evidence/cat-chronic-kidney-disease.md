@@ -28,7 +28,7 @@
 | 나이 든 고양이에서 더 흔하고 10세 넘은 고양이 30~40% 이상 | S1 | Introduction | "CKD is more common in older cats"; "may affect ⩾30–40% of cats over 10 years of age." |
 | 영국 한 연구에서 5세 이상 고양이 가장 흔한 사망 원인 | S1 | Introduction | "Renal disease was the most common cause of mortality in cats ⩾5 years of age in a UK study" |
 | 나이 외 뚜렷한 위험 요인 미확인 | S1 | Introduction | "Other than age, clear risk factors for development of CKD have not been identified in cats" |
-| Marino: 단일 고양이 전문 병원, 나이대별 무작위 선발, 86마리 분석 | M1 | Methods; Results Part 1; Discussion | "divided into four age groups..."; "Of the 86 remaining..."; "The RS group of cats was recruited from a single feline-only practice in the USA." |
+| Marino: 단일 고양이 전문 병원, 네 나이대 각 25마리 무작위 선발(100마리), 소변 미채취·신장 미확인 14마리 제외, 86마리 분석 | M1 | Methods Part 1; Results Part 1; Discussion | "divided into four age groups..."; "This yielded a cohort of 100 cats with 25 cats that had been randomly selected in each age group."; "Fourteen cats were excluded from the study because either a urine sample was not collected for urine analysis or the kidneys were not visible on radiographs"; "Of the 86 remaining..."; "The RS group of cats was recruited from a single feline-only practice in the USA." |
 | 요비중·방사선 신장 모양 등으로 평가, IRIS 단계 분류(1단계 포함) | M1 | CKD evaluation | "cats with a USG of 1.013–1.034 without other indicators of kidney disease were categorized as CKDneg"; "If the features of parenchymal mineralization, irregular margins and/or misshapen kidneys were seen radiographically..."; "Cats with CKD were staged according to the IRIS guidelines"; 1단계 13.9%(12/86) |
 | 50%(43/86), 예상보다 높음 | M1 | Abstract; Results | "Of the RS cats, 50% (43/86) were CKDpos"; "higher than expected at 50%" |
 | 15세 미만 세 나이대 37.5%, 40.9%, 42.1%로 비슷 | M1 | Discussion | "the prevalence of CKD in the three age groups <15 years was very similar (37.5%, 40.9%, 42.1%)" |
@@ -51,7 +51,8 @@
 | 수분 충분한 고양이에 적용 | S1 | Routine investigation and staging | "Staging is applicable in cats with confirmed, stable CKD that are well hydrated" |
 | 크레아티닌·SDMA 불일치 시 더 높은 단계 | I1 | Staging System | "If in doubt, the IRIS Board advises that the higher stage be applied" |
 | 가능하면 단백뇨·혈압으로 세분 | I1 | Staging System | "the IRIS Board recommends that dogs and cats be substaged whenever possible" |
-| 1단계는 다른 이상 필요 + 다섯 예 | I1 | Staging System | "for a patient to be classified in Stage 1, for example, some other abnormality must be detected"; 다섯 항목: 신장 외 원인 없는 농축 능력 부족, 지속 신장성 단백뇨, 촉진·영상 확인 신장 크기·모양 이상, 생검 이상, 수분 충분 상태에서 반복 측정 크레아티닌·SDMA 상승 |
+| 크레아티닌 정상 범위 환자의 1단계 분류에는 다른 이상 필요 + 다섯 예 | I1 | Staging System | "for a patient to be classified in Stage 1, for example, some other abnormality must be detected"; 다섯 항목: 신장 외 원인 없는 농축 능력 부족, 지속 신장성 단백뇨, 촉진·영상 확인 신장 크기·모양 이상, 생검 이상, 수분 충분 상태에서 반복 측정 크레아티닌·SDMA 상승 |
+| SDMA 15~17 μg/dl이면 1단계 | I1 | Staging System | "Dogs and cats with blood SDMA values of 15 to 17 would be placed in IRIS CKD Stage 1" |
 | UPC <0.2 비단백뇨, 0.2–0.4 경계, >0.4 단백뇨 | S1 | Managing proteinuria | "Non-proteinuric: UPCR <0.2"; "Borderline proteinuric: UPCR 0.2–0.4"; "Overtly proteinuric: UPCR >0.4" |
 | 단백뇨 지속 확인: 2주 이상 걸쳐 3회 이상 소변 | I1 | Staging System | "in three or more urine samples collected over at least a two-week period" |
 | 고혈압: SBP 지속 >160–180 mmHg; 목표 <150–160 | S1 | Managing hypertension | "hypertension is usually defined as an SBP persistently >160–180 mmHg"; "treatment aims to reduce SBP to <150–160 mmHg." |
@@ -77,3 +78,4 @@
 ## 독립 검수 경과
 - 1차(새 에이전트, 원고·참고문헌만 전달): 불일치 1(영상 구조 변화를 진단 기준 목록에 넣음), 출처에 없음 1("진찰이나 영상에서 확인" 괄호), 주의 1(Marino "작은 표본"은 한계 서술 맥락 아님), 단순화 3(지속 증상 병력 대안 누락, IRIS "If in doubt" 조건 누락, 단백 동화 스테로이드 부작용 이유 누락) → 모두 수정.
 - 2차(다른 새 에이전트): 불일치 0, 부분 일치 1(CKD 고양이 장기 손상 간주는 표 5의 160–179 mmHg 행 한정), 출처에 없음 3(편집 해설: "둘 중 하나" 일반화 불가, 중앙값 해설, 15% 상승 확인 논리) → 규칙대로 4문장 모두 삭제.
+- 외부 검수(PR #49 댓글, 6d4789f 대상): 불일치 2 — (1) Marino 무작위 선발 수(100마리)와 분석 수(86마리) 구분 누락, (2) §4 소제목 "1단계는 수치만으로 정하지 않는다"가 SDMA 지속 상승·15~17 μg/dl 1단계 규정과 어긋남 → 둘 다 수정(선발·제외·분석 수 명시, 소제목을 크레아티닌 한정으로 바꾸고 SDMA 1단계 문장 추가).
