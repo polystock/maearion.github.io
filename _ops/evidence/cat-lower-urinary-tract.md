@@ -80,7 +80,7 @@
 | 용해에 2~3주, 2~3주마다 영상 확인 | T1 | Table 1 | "Dissolution may take 2-3 weeks and can be monitored with imaging every 2-3 weeks." |
 | 녹이기 예외: 약·사료 못 줌, 폐색 등으로 결석이 소변에 잠기지 않음, 감염 조절 안 됨 | L1 | Rec. 1.1 | "(1) medications or dissolution foods cannot be administered ... (2) ... urinary obstruction ... (3) uncontrollable infection" |
 | 수산칼슘 결석은 약으로 녹지 않음 | L1 | Rec. 2.3 rationale | "Calcium oxalate uroliths are not amenable to medical dissolution." |
-| 요도로 나올 만큼 작은 방광결석은 수술 아닌 방법으로 | L1 | Rec. 1.2 | "...removed by medical dissolution, voiding urohydropropulsion, basket retrieval, or other extraction procedures that do not involve surgical intervention." |
+| (증상 있는 방광결석) 요도로 나올 만큼 작으면 수술 아닌 방법으로 | L1 | Rec. 1.2 (제목 "Urocystoliths Associated with Clinical Signs should be Removed by Minimally Invasive Procedures") | "...removed by medical dissolution, voiding urohydropropulsion, basket retrieval, or other extraction procedures that do not involve surgical intervention." |
 | 감염성 스트루바이트 제외 모든 결석에서 수분 많은 사료가 예방의 초석 중 하나 | L1 | Part 3 intro | "For all mineral types (except infection-induced struvite), feeding diets high in moisture is one of the cornerstones of urolith prevention strategies." |
 | (수산칼슘·요산·시스틴 예방) 수분 75% 넘는 사료, 또는 건사료에 물 더하기 | L1 | Rec. 3.3·3.4·3.5 rationale | "High-moisture (>75% water) foods should be recommended. Alternatively, sufficient water can be added to dry kibble..." |
 | 고양이 요비중 1.030 미만 목표 | L1 | Rec. 3.3 rationale | "Strive to achieve a urine specific gravity <=1.020 in dogs and <1.030 in cats" |
@@ -96,3 +96,10 @@
 ## 검수 반영 메모
 - 1차 독립 검수(불일치 0건) 주의 사항 반영: 수분 사료 "초석 중 하나"·감염성 스트루바이트 제외로 범위 한정, 75%·요비중 1.030은 수산칼슘·요산·시스틴 예방 권고로 한정, 권고 1.2(비수술 제거)를 결석 전반 단락으로 분리, 회음 요도 성형술 비용 예시 추가, Buffington 해석 문장 원문에 가깝게 수정.
 - Piyarungsri 2020 학술지명·논문번호는 열람본에서 확인되지 않아 넣지 않음.
+| 증상 없고 폐색 가능성 낮은 방광결석은 제거 불필요, 정기 관찰·보호자 교육, 증상 생기면 제거 고려 | L1 | Rec. 1.3 | "Nonclinical Urocystoliths Unlikely to Cause Urinary Obstruction do not Require Removal"; "need only periodic monitoring and appropriate client education" |
+| 증상 없어도 폐색 가능성 큰 매끈한 결석은 제거·용해 | L1 | Rec. 1.4 | "Nonclinical Urocystoliths Likely to Cause Urinary Obstruction should be Removed..."; "should have their uroliths removed or dissolved" |
+| 저자 제안: 고양이 수보다 화장실을 더 많이 두면 부적절한 배설 행동 감소 가능, 관련 연구 매우 적음 | P1 | Discussion | "providing an appropriate number of litter boxes, i.e., more litter boxes than cats"; "may also reduce inappropriate elimination behaviour that can lead to FLUTD"; "very few studies have researched litter box management for cats" |
+
+## 외부 검수 반영 (대상 c5e2cb4)
+- 112번: 권고 1.2는 증상 있는 결석 대상임을 밝히고 1.3(무증상·폐색 위험 낮음 → 관찰), 1.4(무증상·폐색 위험 큼 → 제거·용해) 추가. PMC 원문 재열람으로 확인.
+- 149번: "화장실 개수 기준 없음" 문장 삭제. Piyarungsri 고찰의 저자 제안을 연관과 구분해 서술. iCatCare의 화장실 개수 권고는 이번에도 원문 열람 실패(요약만)라 쓰지 않음.
