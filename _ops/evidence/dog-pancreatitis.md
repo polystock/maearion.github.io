@@ -26,7 +26,7 @@
 
 | 본문 문장(또는 수치) | 출처 | 원문 위치 | 원문 해당 내용 요지 |
 |---|---|---|---|
-| 통증성 염증 질환, 생명 위협 가능, 대개 입원 | F1 | 본문 | "painful inflammatory disease of the pancreas that can be life-threatening"; "generally requires that dogs be hospitalized for treatment" |
+| 통증성 염증 질환, 생명 위협 가능 | F1 | 본문 | "painful inflammatory disease of the pancreas that can be life-threatening" |
 | 대부분 저절로 생김, 일부 품종에서 흔함, 재발·만성 가능 | F1 | 본문 | "In most cases, it occurs spontaneously."; "more common in certain breeds"; "may become a recurring or chronic condition" |
 | 증상: 식욕 없음, 구토, 허약, 복통, 기도 자세 | D1 | 2절 | "includes anorexia, vomiting, weakness, and abdominal pain"; "the so-called "prayer position"" |
 | 설사, 메스꺼움 | D1 | 2절 | "Additional signs of AP may include diarrhea and evidence of nausea" |
@@ -73,3 +73,8 @@
 - 1차 독립 검수: 불일치 1건("위험도 비" → 오즈비로 수정). 열람 불가 4건 중 시험 ID(AH0027)와 French 호수 "(1)"은 참고 문헌에서 삭제. 일반화 주의 반영: lead "시간적 연관만으로" → "흔히 시간적 연관으로", FAQ의 입원 문구를 적응증과 분리, 과체중 수치를 "후향 연구 2편" 서술로 정리, 초음파 "세 가지"를 명시.
 - 2차 독립 검수(새 에이전트): 불일치 0건, 출처에 없음 1건, 열람 불가 3건. 규칙대로 삭제·수정: 6절 해석 문장(출처에 없음) 삭제, "전통적인 기준" 구절 삭제, MCAI "평균" 삭제. 사망 5마리의 군별 내역은 2차 검수가 대조군 2마리 추가 안락사(시험 직후)를 함께 지적해 내역을 빼고 총수만 남김. 일반화 주의 반영: 설명·FAQ의 "원인을 찾지 못한다" → "못하는 것으로 여겨진다", FAQ "오랫동안" → "그동안", 정리 절의 FDA 위험 요인 표현을 원문대로 좁힘.
 - FOI 신청 번호는 1차 검수에서 원문 확인("Application Number 141-567")했으나 2차에서 열람 불가로 남아, 원고 참고 문헌에서 신청 번호와 신청 유형 문구를 빼고 문서명·승인일만 남김.
+
+## 외부 검수 반영 (대상 eda99d7)
+- 주장 1(제목·2절의 "초기" 증상, 출처에 없음): 원문은 급성 췌장염의 임상 징후를 나열할 뿐 초기 단계로 한정하지 않음 → 제목·OG·구조화 제목·2절 제목·분류 페이지·첫 화면 목록에서 "초기" 삭제("강아지 췌장염 — 증상과 위험 요인").
+- 주장 4(도입·1절 "대개 입원 치료가 필요", 출처에 없음): FDA 보도 자료 문구 자체는 맞지만 전체 환자에 대한 일반화는 임상 원문에서 확인되지 않음 → 두 곳에서 삭제. og_description의 "입원 보조 치료"도 "보조 치료"로.
+- 분류 페이지 요약의 "대부분 원인 불명이고" → "원인 불명으로 여겨지고"(본문과 일치).
