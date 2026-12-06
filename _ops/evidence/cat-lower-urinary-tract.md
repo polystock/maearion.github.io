@@ -96,10 +96,11 @@
 ## 검수 반영 메모
 - 1차 독립 검수(불일치 0건) 주의 사항 반영: 수분 사료 "초석 중 하나"·감염성 스트루바이트 제외로 범위 한정, 75%·요비중 1.030은 수산칼슘·요산·시스틴 예방 권고로 한정, 권고 1.2(비수술 제거)를 결석 전반 단락으로 분리, 회음 요도 성형술 비용 예시 추가, Buffington 해석 문장 원문에 가깝게 수정.
 - Piyarungsri 2020 학술지명·논문번호는 열람본에서 확인되지 않아 넣지 않음.
-| 증상 없고 폐색 가능성 낮은 방광결석은 제거 불필요, 정기 관찰·보호자 교육, 증상 생기면 제거 고려 | L1 | Rec. 1.3 | "Nonclinical Urocystoliths Unlikely to Cause Urinary Obstruction do not Require Removal"; "need only periodic monitoring and appropriate client education" |
+| 증상 없고 녹지 않는 결석이 너무 크거나 불규칙해 폐색 가능성 낮으면 제거 불필요, 정기 관찰·보호자 교육, 증상 생기면 제거 고려 | L1 | Rec. 1.3 | "Nonclinical Urocystoliths Unlikely to Cause Urinary Obstruction do not Require Removal"; 증상 없는 개·고양이의 "nondissolvable uroliths" 중 요도를 통과하기에 너무 크거나 폐색을 일으키기에 너무 불규칙한 것은 "need only periodic monitoring and appropriate client education" |
 | 증상 없어도 폐색 가능성 큰 매끈한 결석은 제거·용해 | L1 | Rec. 1.4 | "Nonclinical Urocystoliths Likely to Cause Urinary Obstruction should be Removed..."; "should have their uroliths removed or dissolved" |
 | 저자 제안: 고양이 수보다 화장실을 더 많이 두면 부적절한 배설 행동 감소 가능, 관련 연구 매우 적음 | P1 | Discussion | "providing an appropriate number of litter boxes, i.e., more litter boxes than cats"; "may also reduce inappropriate elimination behaviour that can lead to FLUTD"; "very few studies have researched litter box management for cats" |
 
 ## 외부 검수 반영 (대상 c5e2cb4)
 - 112번: 권고 1.2는 증상 있는 결석 대상임을 밝히고 1.3(무증상·폐색 위험 낮음 → 관찰), 1.4(무증상·폐색 위험 큼 → 제거·용해) 추가. PMC 원문 재열람으로 확인.
 - 149번: "화장실 개수 기준 없음" 문장 삭제. Piyarungsri 고찰의 저자 제안을 연관과 구분해 서술. iCatCare의 화장실 개수 권고는 이번에도 원문 열람 실패(요약만)라 쓰지 않음.
+- 외부 재검수(대상 9cbcfa6) 112번 잔여: 권고 1.3의 대상을 "녹지 않고, 너무 크거나 불규칙해 폐색 위험이 낮은 결석"으로 좁힘(앞서 PMC 원문 열람 내용과 일치).
