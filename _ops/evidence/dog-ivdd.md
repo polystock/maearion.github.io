@@ -88,3 +88,6 @@
 | 디스크 부위를 등·허리로 한정하지 않음(목·등을 함께 물음) | D1 | Materials and Methods (ii) Intervertebral Disc Disease | "Owners of affected dogs were also asked to report the location of the problem disc(s) as cervical or thoracic (or both)" |
 | CT는 탈출 물질이 석회화됐을 때, 특히 젊은~중년 연골이영양성 개에서 민감 | O1 | 3.3 | "When extruded material is mineralized, especially in young to middle‐aged adult, chondrodystrophic dogs,"; "CT is sensitive in diagnosis and treatment planning." |
 | NSAID 최소 5~7일은 특별한 금기가 없을 때 | O1 | 4.4 | "The use of NSAIDs for at least 5‐7 days is recommended in dogs managed medically for TL‐IVDE,"; "provided there is no specific contraindication." |
+
+## 외부 재검수 반영 (PR #52 댓글, 검수 대상 5d0669b)
+- 88번: "56마리는 증상이 있었지만 수의사 진단이 없었다"는 표현이 56마리 전체에 증상이 있었다고 읽힌다는 지적. 원문 두 곳(Abstract Results "56 dogs were excluded from further analyses due to a lack of veterinary-diagnosis of their clinical signs."; Statistical analysis "Dogs whose owners were unsure as to their IVDD status ... were excluded from analyses.")이 모두 뒷받침하는 범위로 좁혀 "수의사 진단이 확인되지 않아 분석에서 뺀 56마리"로 수정. 분석 대상 1,975마리는 310(Cases)+1,665(Non-Cases), 310/1,975=15.7%.
