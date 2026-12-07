@@ -63,3 +63,4 @@
 /cat-vomiting.html
 /cat-chronic-kidney-disease.html
 /cat-lower-urinary-tract.html
+/dog-ivdd.html
