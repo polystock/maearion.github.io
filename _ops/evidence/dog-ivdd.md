@@ -79,3 +79,12 @@
   - 8절 개창술 권고 문장 → 출처와 일치하나 '다른 디스크 재발' 문단에 붙어 목적이 잘못 읽힐 수 있다는 지적으로 삭제.
   - 리드: "등이 길수록" → "체형 연구에서는 어깨 높이에 비해 등이 길수록"(P1 Abstract BL:HW), "마비된 개는 수술" → "걷지 못하거나 마비된 개는 수술"(O1 4.1, 2차 검수 #34). description도 같게 수정.
   - 9절 4주 활동 제한에 "근거 수준은 낮다" 단서 추가(O1 4.3).
+
+## 외부 검수 반영 (PR #52 댓글, 검수 대상 9d38510)
+외부 검수 판정은 근거로 쓰지 않고, 지적된 세 곳을 원문에서 다시 열어 확인한 뒤 고쳤다.
+| 본문 문장(또는 수치) | 출처 | 원문 위치 | 원문 해당 내용 요지 |
+|---|---|---|---|
+| 2,031마리 중 수의사 진단 없는 56마리 제외, 진단 310마리, 유병률 15.7% (분모 2,031 아님) | D1 | Abstract (Results) | "Three-hundred and ten dogs were classed as Cases based on veterinary-diagnosis of IVDD"; "56 dogs were excluded from further analyses due to a lack of veterinary-diagnosis of their clinical signs."; "The remaining1665 dogs ... Non-Cases."; "The overall prevalence of IVDD was 15.7 %" (310/(310+1665)=15.7%) |
+| 디스크 부위를 등·허리로 한정하지 않음(목·등을 함께 물음) | D1 | Materials and Methods (ii) Intervertebral Disc Disease | "Owners of affected dogs were also asked to report the location of the problem disc(s) as cervical or thoracic (or both)" |
+| CT는 탈출 물질이 석회화됐을 때, 특히 젊은~중년 연골이영양성 개에서 민감 | O1 | 3.3 | "When extruded material is mineralized, especially in young to middle‐aged adult, chondrodystrophic dogs,"; "CT is sensitive in diagnosis and treatment planning." |
+| NSAID 최소 5~7일은 특별한 금기가 없을 때 | O1 | 4.4 | "The use of NSAIDs for at least 5‐7 days is recommended in dogs managed medically for TL‐IVDE,"; "provided there is no specific contraindication." |
