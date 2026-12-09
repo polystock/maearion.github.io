@@ -41,6 +41,7 @@
 | 흔한 침범 부위(얼굴, 귓바퀴 안쪽, 배, 겨드랑이, 사타구니, 항문 주위, 다리 끝) | H1 | Detailed interpretation of the historical and clinical features | "The face, concave aspect of the ear pinnae, ventrum, axillae, inguinal area, perineal area and distal extremities are most commonly affected" |
 | Favrot 기준 7항목 | H1 | Table 4 Set 2 | Age at onset < 3 years; Mostly indoor; "Alesional" pruritus at onset; Affected front feet; Affected ear pinnae; Non-affected ear margins; Non-affected dorso-lumbar area |
 | 5개 충족, 단독 진단 금지·유사 질환 배제 | H1 | Table 4 각주 | "5 criteria should be fulfilled"; "Do not use alone for diagnosis of canine AD, and rule out resembling diseases" |
+| 용어: CAFR, 음식 관련 가려움의 두 기전(불내성/알레르기), 문서의 '음식 알레르기'=CAFR | H1 | Step 4, 약어 목록 | "Food related pruritus can be caused by two different mechanisms, one a non-immune mediated reaction (food intolerance)… the other immune mediated which includes IgE-mediated hypersensitivity (food allergy)"; "CAFR: Cutaneous adverse food reaction" |
 | 음식 알레르기는 아토피와 임상적으로 구별되지 않을 수 있음 | H1 | Step 4 | "dogs with CAFR may be indistinguishable clinically from canine AD" |
 | 위장 증상은 음식성에서 더 전형적 | H1 | Step 4 | "more typically seen with food-induced canine AD" |
 | 연중 증상이면 제한식으로만 배제 | H1 | Step 4 | "In any canine AD case that has year-round clinical signs, CAFR can only be ruled out by effective strict elimination diet trials." |
@@ -71,3 +72,4 @@
 ## 검수 경과
 - 1차 독립 검수: 72행 중 불일치 5건(단정형 3, '앞발 핥기'를 기준으로 쓴 것 1, 호발 부위를 알레르기 전체로 넓힌 것 1) → 모두 수정. 결절 서술·출처 위치 표기도 보정.
 - 2차 독립 검수(새 에이전트): 63행 일치, 불일치·출처에 없음·열람 불가 0건. 참고 지적 2건(표 1이 일부임, "allergy investigation" 번역) 반영.
+- 외부 검수(PR #54 댓글, 대상 8a14cf0): 불일치 1건(음식 알레르기와 CAFR을 같은 용어로 씀) → §2 표를 '피부 음식 이상 반응'으로 고치고 §4에 용어 문단, FAQ3에 한 문장 추가. 수정 문장은 새 독립 에이전트가 Hensel Step 4·Bajwa 2023 Table 1과 대조해 3/3 일치. 외부 검수의 '열람 불가' 44건은 Bajwa 2016·2023 PMC 본문을 외부 검수 환경에서 열지 못한 것으로, 내부 1·2차 검수는 두 글의 PMC 본문을 열어 대조했다.
