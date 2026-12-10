@@ -60,3 +60,9 @@
 | 꽉 붙잡기·통증·두려움 경험이 이후 반응에 영향 | A1 | The individual cat | "An adverse experience during a veterinary visit, such as tight restraint or triggering of pain or fear" (… can lead to the cat becoming highly reactive at future visits — 1차 검수에서 원문 확인) |
 | 무는 이유 자체를 직접 밝힌 연구 못 찾음 | — | 조사 결과 | 이번에 연 자료 어디에도 쓰다듬기 중 무는 행동의 기전을 직접 측정한 결과 없음 |
 | 새로 무는 경우 진료 권고 | — | 작성자 권고 | 연구 결과가 아닌 안전 권고로 표기 |
+
+## 수정 이력
+- 2026-12-11 외부 검수(PR #55 댓글, 기준 79b871c) "출처에 없음" 2건 반영:
+  (1) 도입·FAQ1 "쓰다듬는 손을 무는 일은 드물지 않다" → "쓰다듬을 때의 공격 반응은 드물지 않게 보고된다"로 바꾸고, R1은 보호자가 인식한 공격 전체를 물었으며 손을 문 경우만 따로 센 빈도는 없다고 도입·§1·FAQ1에 명시. 근거: R1 Materials and methods "human directed aggression as perceived by the owner"; Discussion p.839 "petted or put onto a lap".
+  (2) description·FAQ3 "하악·앞발 치기·물기" → "하악·으르렁, 앞발 치기, 물기를 한 번이라도"로 H1 정의와 일치시킴. 근거: H1 Results p.7 "composite of hiss/growl, cuff/swipe, bite".
+  (3) 재검수(새 에이전트) 결과 "낯선 사람이 5분 동안 만난 결과"(§4·note)는 참가자가 고양이와 초면이라는 원문 문장을 확인하지 못해 "참가자가 5분 동안 만난 결과"로 바꿈.
