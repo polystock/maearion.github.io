@@ -25,21 +25,8 @@ crumb_name: >-
 
   <p class="list-title">문서 {{ site.docs | where: "category", page.cat | size }}건</p>
   <ul>
-    <li><a href="/dog-joint-supplement-guide.html">관절 영양제 성분, 근거 등급으로 다시 보기<span class="summary">오메가3·콜라겐·글루코사민을 임상 근거 강도 순으로 재배치</span></a></li>
-    <li><a href="/dog-weight-joint-health.html">체중과 관절 건강 — 영양제보다 먼저인 것<span class="summary">초기 체중 11~18% 감량과 파행 감소의 연관, 객관적 측정 근거</span></a></li>
-    <li><a href="/dog-muscle-management.html">강아지 제지방량, 라브라도 평생 추적에서는 9세 이후 줄었다<span class="summary">평생 25% 제한급여군은 감소 시점이 2년 늦었다. MCS 네 부위로 집에서 확인하는 법</span></a></li>
-    <li><a href="/dog-periodontal-disease.html">개 치주질환 유병률은 왜 9%에서 100%까지 갈리는가<span class="summary">진단 방법과 연구 대상이 함께 만드는 격차. 소형견 위험과 무마취 처치에 대한 학회 입장</span></a></li>
-    <li><a href="/dog-patellar-luxation.html">슬개골 탈구 — 등급, 소형견 소인, 수술 판단<span class="summary">영국 21만 마리 기록의 유병률 1.30%, 1~4등급의 뜻, 1·2등급은 다리를 저는지로 판단이 갈리는 이유</span></a></li>
-    <li><a href="/dog-senior-signs.html">노령견의 신호 구분 — 정상 노화와 인지기능장애<span class="summary">8세 넘은 개의 약 14~22.5%가 겪는 인지 장애의 신호(DISHAA), 통증·장기 질환과의 감별, 경도 인지 장애에서의 진행</span></a></li>
-    <li><a href="/pet-senior-health-changes.html">관절 외 노령기 변화 — 신장 수치, 혈압, 갑상선, 눈<span class="summary">IRIS 만성 신장병 1~4단계(크레아티닌·SDMA)와 단백뇨·혈압 기준, AAFP 노령묘 기본 검사 다섯 가지와 검진 주기</span></a></li>
-    <li><a href="/dog-cough-cold.html">강아지 "감기" — 기침·켄넬코프 증상과 병원에 갈 때<span class="summary">대개 가볍고 1~2주면 낫지만 열·기운 없음·식욕 저하·빠른 호흡이 함께 오면 폐렴 확인, 항생제는 대부분 불필요, 백신은 감염이 아니라 중증도를 줄인다</span></a></li>
-    <li><a href="/dog-tear-staining.html">강아지 눈물과 눈물 자국 — 원인과 확인할 것<span class="summary">붉은 갈색은 눈물 속 포르피린, 넘치는 원인은 비루관 폐쇄·염증·눈꺼풀 이상 등. 보편적 치료는 없고, FDA는 항생제 함유 눈물 자국 제품에 경고했다</span></a></li>
-    <li><a href="/cat-vomiting.html">고양이가 토하는 이유 — 헤어볼과 질병 신호 구분<span class="summary">삼킨 털은 대부분 변으로 나간다. 잦은 헤어볼은 정상이라 볼 근거가 약하고, 만성 장질환의 가장 흔한 증상인 체중 감소는 자주 놓친다</span></a></li>
-    <li><a href="/cat-chronic-kidney-disease.html">고양이 만성 신장병 — 초기 신호와 IRIS 단계<span class="summary">10세 넘은 고양이의 30~40% 이상이 앓을 수 있다. 체중 감소·다음다뇨·탈수 신호, 크레아티닌과 요비중으로 하는 진단, 단계별 생존 기간, 처방식은 근거가 있고 보조제는 대부분 없다</span></a></li>
-    <li><a href="/cat-lower-urinary-tract.html">고양이가 화장실에 자주 가거나 울 때 — 하부요로질환<span class="summary">수컷이 힘만 주고 소변을 못 보면 응급이다. 가장 흔한 원인은 원인 불명의 특발성 방광염이고, 건강한 성묘에서 세균 감염은 3% 미만이다</span></a></li>
-    <li><a href="/dog-pancreatitis.html">강아지 췌장염 — 증상과 위험 요인<span class="summary">구토·식욕 없음·복통이 대표 증상이지만 췌장염만의 증상은 없다. 대부분 원인 불명으로 여겨지고, 품종·과체중·쓰레기 섭취 등은 연관이지 인과가 아니다</span></a></li>
-    <li><a href="/dog-ivdd.html">강아지 디스크(추간판 질환) — 증상, 단계, 수술 판단<span class="summary">뒷다리를 끌거나 일어서지 못하면 바로 병원에. 걸을 수 있으면 내과 관리도 가능하지만, 깊은 통증 감각이 없는 마비는 수술해도 61%, 내과 관리는 21%만 좋은 결과를 보였다</span></a></li>
-  </ul>
+{% assign cat_docs = site.docs | where: "category", page.cat | sort: "list_order" %}{% for d in cat_docs %}    <li><a href="{{ d.url }}">{{ d.list_title | default: d.title }}<span class="summary">{{ d.list_summary }}</span></a></li>
+{% endfor %}  </ul>
 
   <div class="planned">
     <h2>앞으로 다룰 주제</h2>

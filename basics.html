@@ -25,14 +25,8 @@ crumb_name: >-
 
   <p class="list-title">문서 {{ site.docs | where: "category", page.cat | size }}건</p>
   <ul>
-    <li><a href="/cat-dog-metabolism.html">개와 고양이는 왜 다르게 먹는가 — 소화·대사의 차이<span class="summary">고양이가 타우린·아르기닌을 반드시 먹어야 하는 이유와, 개가 전분 소화에 적응한 과정</span></a></li>
-    <li><a href="/cat-dog-senses.html">개와 고양이는 세상을 어떻게 지각하는가 — 후각·시각·청각<span class="summary">후각 수용체 유전자, 이색형 색각, 어둠과 해상도의 맞교환, 사람이 못 듣는 소리</span></a></li>
-    <li><a href="/dog-aging-biology.html">개는 왜, 어떻게 늙는가 — 체구와 수명, 근감소증, 인지<span class="summary">대형견은 일찍 늙는 것이 아니라 빠르게 늙는다. 근육 감소와 인지기능장애의 진행</span></a></li>
-    <li><a href="/cat-aging-biology.html">고양이는 어떻게 늙는가 — 수명, 생애 단계, 노령기에 늘어나는 것<span class="summary">10세 초과가 노령, 12세 이후 에너지 요구량은 다시 늘어난다. 신장·갑상선·관절과 행동 변화</span></a></li>
-    <li><a href="/pet-body-temperature-sleep.html">개와 고양이의 체온과 수면 — 정상 범위, 재는 법, 잠의 구조<span class="summary">성견 직장 체온 참고 범위 37.7~39.5℃, 고양이 체온 측정의 기준, 개는 나누어 자고 고양이는 박명에 움직인다</span></a></li>
-    <li><a href="/breed-genetic-predisposition.html">품종별 유전 질환 소인 — 변이를 가진 것과 병이 생기는 것은 다르다<span class="summary">개 57%·고양이 22.5%가 질병 변이를 가졌지만 위험군은 훨씬 적었다. 단두 체형과 호흡, 콜리 계열의 약물 감수성</span></a></li>
-    <li><a href="/pet-digestive-physiology.html">소화기의 기본 생리 — 먹은 것이 지나가는 시간, pH, 장내 미생물<span class="summary">중대형견 캡슐 측정에서 위 배출 중앙값 719분·전체 통과 약 46시간, 위 pH 1.6. 장내 세균의 분포와 역할, 항생제·설사와 미생물</span></a></li>
-  </ul>
+{% assign cat_docs = site.docs | where: "category", page.cat | sort: "list_order" %}{% for d in cat_docs %}    <li><a href="{{ d.url }}">{{ d.list_title | default: d.title }}<span class="summary">{{ d.list_summary }}</span></a></li>
+{% endfor %}  </ul>
 
   <div class="planned">
     <h2>앞으로 다룰 주제</h2>
