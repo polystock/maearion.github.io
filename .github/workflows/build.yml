@@ -23,6 +23,26 @@ jobs:
         run: bundle install
       - name: Build site
         run: bundle exec jekyll build
+      - name: Check every doc is linked (no orphan pages)
+        run: |
+          fail=0
+          for f in _docs/*.html; do
+            slug=$(basename "$f" .html)
+            cat=$(grep -m1 '^category:' "$f" | awk '{print $2}')
+            grep -q '^list_order:' "$f" || { echo "::error file=$f::list_order 없음"; fail=1; }
+            if [ "$cat" != "myths" ]; then
+              grep -q '^list_summary:' "$f" || { echo "::error file=$f::list_summary 없음"; fail=1; }
+              grep -q "href=\"/$slug.html\"" "_site/$cat.html" || { echo "::error file=$f::$cat.html 목록에 없음"; fail=1; }
+            fi
+            grep -q "href=\"/$slug.html\"" _site/index.html || { echo "::error file=$f::index.html 전체 문서에 없음"; fail=1; }
+            grep -q "maearion.com/$slug.html</loc>" _site/sitemap.xml || { echo "::error file=$f::sitemap.xml에 없음"; fail=1; }
+          done
+          while read -r u; do
+            [ -z "$u" ] && continue
+            p="_site${u}"; [ "$u" = "/" ] && p="_site/index.html"
+            [ -f "$p" ] || { echo "::error::URL_MANIFEST.txt의 $u 가 사이트에 없음"; fail=1; }
+          done < URL_MANIFEST.txt
+          exit $fail
       - name: List site files
         run: find _site -type f -print | sort
       - name: Upload site artifact

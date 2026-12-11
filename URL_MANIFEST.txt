@@ -65,4 +65,3 @@
 /cat-lower-urinary-tract.html
 /dog-pancreatitis.html
 /dog-ivdd.html
-/dog-paw-licking.html

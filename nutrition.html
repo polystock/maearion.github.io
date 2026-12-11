@@ -25,15 +25,8 @@ crumb_name: >-
 
   <p class="list-title">문서 {{ site.docs | where: "category", page.cat | size }}건</p>
   <ul>
-    <li><a href="/dog-daily-calorie-calculation.html">강아지 하루 필요 칼로리 계산법<span class="summary">RER·MER 공식, 국내 자료에 퍼진 계산식 오류 정정, 사료량 환산</span></a></li>
-    <li><a href="/pet-nutrition-by-age.html">강아지·고양이 나이별 필요 영양<span class="summary">AAFCO 생애단계 기준 수치와, 노령 단계에 공식 기준이 없다는 사실</span></a></li>
-    <li><a href="/pet-supplement-label-reading.html">반려동물 사료·영양제 라벨 읽는 법<span class="summary">등록성분 7종 의무와 효과 표시 시 함량 의무, AAFCO 대조로 본 빈 칸</span></a></li>
-    <li><a href="/cat-taurine-requirement.html">고양이 타우린 기준은 왜 건식과 캔이 두 배 다른가<span class="summary">AAFCO·FEDIAF·국립축산과학원 세 기준 대조, 캔 기준이 높은 이유에 대한 국내 표준의 서술</span></a></li>
-    <li><a href="/dog-supplement-necessity.html">완전사료를 먹는 개에게 영양제가 필요한 때<span class="summary">완전사료 표시의 의미, 자가조리식의 영양 불균형, 얹었을 때 문제가 되는 칼슘·비타민D</span></a></li>
-    <li><a href="/dog-treat-calorie-limit.html">간식 총량 관리 — 하루 열량의 10% 기준은 어디서 왔나<span class="summary">AAHA·WSAVA 지침 원문으로 추적한 10%의 출처, 10%를 시험한 연구, 체중별 간식 열량 한도</span></a></li>
-    <li><a href="/pet-water-intake.html">개·고양이 수분 섭취량 — 정상 범위와 이상 신호<span class="summary">다음증 기준(체중 1kg당 하루 100mL 초과), 건강한 개·고양이 실측값, 건식·습식에 따른 차이, 흔한 원인 질환</span></a></li>
-    <li><a href="/pet-food-type-comparison.html">사료 종류별 비교 — 건식·습식·생식, 차이는 수분과 가열에서 온다<span class="summary">수분 기준(건식 14% 이하·습식 60% 이상), 건물 기준 환산, 수분과 체중 연구(고양이·개), 생식 사료의 병원체 검출과 기관 권고</span></a></li>
-  </ul>
+{% assign cat_docs = site.docs | where: "category", page.cat | sort: "list_order" %}{% for d in cat_docs %}    <li><a href="{{ d.url }}">{{ d.list_title | default: d.title }}<span class="summary">{{ d.list_summary }}</span></a></li>
+{% endfor %}  </ul>
 
   <div class="planned">
     <h2>앞으로 다룰 주제</h2>
