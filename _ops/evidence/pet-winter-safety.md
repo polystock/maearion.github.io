@@ -64,5 +64,6 @@
 | 35~40℃, 1~2시간, 7~10일, 결론 | T | p.106, 108–109 | "most heat pads reach ~35-40ºC"; "up to 7-10 days"; "even at low device temperature" |
 | 열원에서 벗어나지 못할 수 있음 | B | Active surface rewarming | "patients may not be able to move away from a heat source" |
 | 107건, 54건(50.5%), 부상 4명, 권고 | S | 본문·표 | "총 107건"; "총 4명의 부상자" |
+| 연도별 건수여서 계절은 알 수 없음 | S | 표 | 2019년 46, 2020년 28, 2021년(11.30. 기준) 33. 월별·계절별 수치 없음 |
 | CO 개 4·고양이 2 | R | 초록 | "recumbency, disorientation, dyspnea, and stiffness"; "6-8 hour exposure" |
 | 엔진 위 고양이 | C | 본문 | "scare away any cats warming themselves on the engine" |
