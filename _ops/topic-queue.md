@@ -57,3 +57,21 @@
 - cat-petting-biting | behavior | 고양이가 쓰다듬다가 갑자기 무는 이유
 - cat-purring | basics | 고양이 골골송은 왜 내나
 - pet-end-of-life-quality | care | 노령 반려동물의 마지막 시기 — 신호와 삶의 질 평가
+
+추가 (2026-12-16, 분류 페이지 예고분 + 계절·소비자 관심 주제. 겨울철 항목을 맨 앞에 둠)
+
+- pet-winter-safety | safety | 겨울철 위험 — 부동액, 저체온, 제설제, 난방기
+- pet-vaccination-schedule | care | 기본 예방접종 — 무엇을, 언제 (WSAVA 지침 기준)
+- heartworm-prevention | health | 심장사상충 — 감염 경로와 예방
+- pet-external-parasites | health | 진드기·벼룩 — 예방과 사람에게 옮는 감염병
+- dog-mitral-valve-disease | health | 소형견 심장병(이첨판 질환) — 심잡음과 ACVIM 단계
+- dog-diarrhea | health | 강아지 설사 — 지켜봐도 될 때와 병원 갈 때
+- dog-ear-infection | health | 강아지 귀 염증(외이염) — 냄새·긁기·머리 털기
+- dog-hypothyroidism | health | 개 갑상선기능저하증
+- cat-hyperthyroidism | health | 고양이 갑상선기능항진증 — 노령묘가 많이 먹는데 마를 때
+- pet-diabetes | health | 개·고양이 당뇨병 — 물 많이 마시고 소변 많을 때
+- dog-cushings | health | 개 쿠싱증후군(부신피질기능항진증)
+- myth-cat-milk | myths | "고양이에게 우유를 줘도 된다"는 사실인가
+- myth-dog-guilty-look | myths | "개는 잘못을 알고 미안한 표정을 짓는다"는 사실인가
+- dog-barking | behavior | 강아지가 계속 짖는 이유와 대처
+- cat-scratching | behavior | 고양이 스크래칭 — 왜 긁고, 어떻게 돌리나
