@@ -52,6 +52,8 @@
 | AAHA 1년 안 1회 뒤 3년, 매년 불필요 | A | PDF CDV·CPV 절, 표 2 | "annual boosters are not necessary" |
 | 정기 건강검진 중심 | W | p.3, p.6 | "en lugar de hablar de 'consultas sobre vacunación'" |
 | 이력 불명 개 1회(26주 초과) / AAHA 2회(16주 초과) / 성묘 2회 | W, A | W p.17, 23, 36; A 표 2 | "Es muy probable que una sola dosis… sea suficiente"; "2 doses… 2-4 weeks apart" |
+| 추가 접종만 늦은 개·고양이는 생백신 1회 | W | p.36 | "No, esto no debería ser necesario."; "Para las vacunas MLV, una sola dosis debería ser suficiente." |
+| 저위험 고양이 3년 이상은 생백신 기준 | W | p.19 | "la revacunación con las vacunas core MLV a intervalos de 3 años o más" |
 | 6주 넘으면 재시작 | W | p.36 | "es necesario reiniciar el régimen" |
 | 항체 검사의 범위, 광견병, 칼리시·허피스·렙토 | W | p.10, p.17, p.40~41 | "Esto también es válido para el virus de la rabia, pero no para muchos otros virus" |
 | 국내 발생 2005년·2014년 이후 없음 | K | 본문 | "2005년 이후 공수병 환자 발생은 없으며, 동물에서도 2014년 이후 광견병 환축 발생 보고는 없으나" |
@@ -68,3 +70,4 @@
 - 2차 뒤 수정한 문장은 다시 검수하지 않았다.
 - 외부 검수(대상 741383fd, 159건: 불일치 3, 출처에 없음 1, 열람 불가 1) 반영: 6~8주 일정의 백신 범위를 개 3종·고양이 3종으로 한정, FeLV 간격을 위험도별로 나눔, AAHA 3년 간격을 홍역·아데노·파보로 한정하고 렙토스피라 포함 제품의 주의 추가, 항체 "감소 속도"를 "남아 있는 양"으로 수정. 휴전선 문장은 질병관리청 원문에서 다시 확인해 유지.
 - 3차(새 에이전트, 바뀐 부분 중심 68행): 일치 66, 불일치 1(FeLV 간격: 외출묘와 백신 종류 범위) → 수정, 열람 불가 1(PMC판에 인쇄 쪽수 없음. 쪽수는 플로리다대 게시 PDF에서 확인).
+- 외부 재검수(대상 65ade6ce, 177건: 불일치 2, 출처에 없음 1) 반영: 저위험 고양이 3년 간격을 생백신으로 한정, 이력 불명(성묘 2회)과 단순 지연(1회)을 나눔. 휴전선 인근 야생동물 문장은 보도자료에 그대로 있으나 독립 근거가 확인되지 않아 삭제.
