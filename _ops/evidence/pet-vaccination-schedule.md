@@ -47,7 +47,8 @@
 | FIP 백신 비권장 | W | p.25 | "no está recomendada para gatos" |
 | 성견 3년 | W | p.16~17, p.36 | "no debe realizarse más de cada tres años" |
 | 고양이 FPV 3년과 예외, FCV/FHV 위험별 | W | p.19, p.36 | "no mayor a cada 3 años para FPV"; 저위험: "animales solitarios de interior que no visitan criaderos" |
-| 렙토 매년, FeLV 2~3년, 광견병 지역 규정 | W | p.17, p.36 | "Es necesaria una revacunación anual contra la leptospirosis" |
+| 렙토 매년, 광견병 지역 규정 | W | p.17, p.36 | "Es necesaria una revacunación anual contra la leptospirosis" |
+| FeLV 12개월 뒤 1회, 이후 노출에 따라 매년 또는 2~3년 | F | 표 2(p.818) | "Revaccinate at 12 months after the last dose in the series"; "Annually for individual cats with regular exposure…"; "At-risk (fighting, outdoor lifestyle, etc.) adult cats should continue to be vaccinated against FeLV annually"; "Every 2–3 years, where product licensure allows"(불활화 백신 행). WSAVA p.36 FAQ는 처음 2회 뒤 2~3년(설명서)이라 적어 다름 |
 | AAHA 1년 안 1회 뒤 3년, 매년 불필요 | A | PDF CDV·CPV 절, 표 2 | "annual boosters are not necessary" |
 | 정기 건강검진 중심 | W | p.3, p.6 | "en lugar de hablar de 'consultas sobre vacunación'" |
 | 이력 불명 개 1회(26주 초과) / AAHA 2회(16주 초과) / 성묘 2회 | W, A | W p.17, 23, 36; A 표 2 | "Es muy probable que una sola dosis… sea suficiente"; "2 doses… 2-4 weeks apart" |
@@ -65,3 +66,5 @@
 - 1차(독립 에이전트, 60행): 일치 57, 불일치 2(항체 검사에서 광견병 예외 누락, 서울시 등록 조건은 개만) → 수정. 출처에 없음 1(조사 간 비교 불가 문장) → 관찰 기간 차이만 적도록 수정. 열람 불가 0.
 - 2차(새 에이전트, 48행): 일치 41, 불일치 4(경미: 저위험 고양이 단서, 서울시 권고의 근거 귀속, WSAVA 쪽 범위, AAHA 표 판본) → 모두 수정. 출처에 없음 1("많은 강아지는 이미 면역") → 삭제. 열람 불가 2: doi 주소(WSAVA 공식 PDF 링크로 교체), WSAVA 표 1~4(근거로 쓰지 않음, 참고 문헌에 밝힘).
 - 2차 뒤 수정한 문장은 다시 검수하지 않았다.
+- 외부 검수(대상 741383fd, 159건: 불일치 3, 출처에 없음 1, 열람 불가 1) 반영: 6~8주 일정의 백신 범위를 개 3종·고양이 3종으로 한정, FeLV 간격을 위험도별로 나눔, AAHA 3년 간격을 홍역·아데노·파보로 한정하고 렙토스피라 포함 제품의 주의 추가, 항체 "감소 속도"를 "남아 있는 양"으로 수정. 휴전선 문장은 질병관리청 원문에서 다시 확인해 유지.
+- 3차(새 에이전트, 바뀐 부분 중심 68행): 일치 66, 불일치 1(FeLV 간격: 외출묘와 백신 종류 범위) → 수정, 열람 불가 1(PMC판에 인쇄 쪽수 없음. 쪽수는 플로리다대 게시 PDF에서 확인).
