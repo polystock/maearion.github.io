@@ -11,6 +11,7 @@
 | F1 | FDA, Keep the Worms Out of Your Pet's Heart (2022-12-22) | fda.gov/animal-veterinary/animal-health-literacy/keep-worms-out-your-pets-heart-facts-about-heartworm-disease | 전문 |
 | F2 | FDA Consumer Update, An Ounce of Prevention (2023-01-24) | fda.gov/consumers/consumer-updates/ounce-prevention-worth-pound-cure | 전문 |
 | A1 | AHS 개 지침 개정 발표문 (2024-04-09) | d3ft8sckhnqim2.cloudfront.net/images/A-News/AHS_Guidelines_NR.pdf | 전문 |
+| A3 | AHS 개 지침 전문 (Revised 2024) | heartwormsociety.org/images/AHS_Canine_Guidelinesweb22NOV2024.pdf | 1~21쪽(표 2·치료 절 미열람) |
 | A2 | AHS 고양이 지침 (Revised 2024) | idexx.com/files/AHS_Feline_Guidelines_WEB_19JUN2025.pdf | 본문 |
 | B1 | Byeon 2007 | PMC2526330 | 초록·방법·결과·고찰(표는 이미지) |
 | S1 | Suh 2017 | PMC5353868 | 초록·방법·결과·표·고찰 |
@@ -22,7 +23,7 @@
 | J1 | Jacobson·DiGangi 2021 | PMC8353148 | 초록·서론·표 일부 |
 
 ## 미열람·사용 안 함
-- AHS 개 지침 전문(2025-06-19 파일) — 미열람. 열람 승인이 되지 않아 열지 못함. 본문은 A1 발표문 내용만 사용.
+- AHS 개 지침 전문: 2025-06-19 파일은 미열람. 외부 검수 지적 뒤 2024-11-22 파일(A3)을 1~21쪽까지 열람해 빠뜨렸을 때 검사 일정을 A3 기준으로 고침.
 - Pak 2009 메타분석(JAKO200931670169880) — 열람함. "pet dogs"에 유기견이 포함된 집단 정의를 2차 검수가 지적해 표에서 삭제.
 - Hou 2017(PMC5776902) — 중국 랴오닝성 고양이 자료라 사용 안 함.
 - PMC2732962 — 미열람.
@@ -48,7 +49,7 @@
 | 항원 검사 약 5개월, 미세사상충 약 6개월 | F1 | 개 검사 | "about 5 months"; "about 6 months" |
 | 7개월 이상은 시작 전 검사, 예방 중에도 매년 | F1 | 개 검사 | "7 months of age and older should be tested" |
 | 매년 항원+미세사상충 검사 | A1 | Heartworm diagnosis | "annual antigen and microfilaria testing" |
-| 빠뜨린 때로부터 7개월 뒤 검사 | A1 | Heartworm diagnosis | "tested 7 months after the lapse" |
+| 빠뜨렸거나 제품을 바꿀 때: 시작 전 검사, 6개월 뒤 재검사, 첫 검사 1년 뒤와 이후 매년 | A3 | 17~18쪽, Testing Considerations Following Noncompliance and When Changing Products | "must be antigen and microfilaria tested prior to starting or changing products"; "must always be retested 6 months later (Figure 6)"; "an infection acquired before starting or resuming preventive therapy"; "one-year anniversary date of the initial test and annually thereafter". 발표문(A1)의 "7 months after the lapse"는 전문의 이 절과 표현이 달라 쓰지 않음 |
 | 예방약은 성충을 못 죽이고 감염견에게 위험 | F1 | 예방 | "do not kill adult heartworms"; "may be harmful or deadly"; 쇼크 유사 반응 |
 | L3·L4에 효과, 거슬러 작용, 30일 넘은 유충엔 성분별 차이 | D1 | 3절 | "no 'forward' action … 'reach-back' efficacy"; "not all MLs are equally effective against worms older than 30 days" |
 | 매달 제형, 6·12개월 주사 | F1 | 예방 | "every 6 or 12 months" |
