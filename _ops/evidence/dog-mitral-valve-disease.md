@@ -36,11 +36,11 @@
 | B2 식이: 가벼운 나트륨 제한, 충분한 단백질·열량, 기호성 | G | 6.4.1 | "mild dietary sodium restriction"; "highly palatable diet with adequate protein and calories" |
 | C: 푸로세미드·피모벤단·ACE 억제제·스피로놀락톤 | G | 6.5.3 | 각 Class I 권고 |
 | C: 이뇨제 시작 후 3~14일 신장 수치·전해질 | G | 6.5.3 | "3‐14 days after initiating furosemide" |
-| C: 저단백 피함, 나트륨 적당히, 진료마다 체중·몸 상태 | G | 6.5.4 | "avoid low‐protein diets"; "Modestly restrict sodium"; BW·BCS 기록 |
+| C: 단백질 충분히, 심한 신부전이 아니면 신장병용 저단백 식단 피함, 나트륨 적당히, 진료마다 체중·몸 상태 | G | 6.5.4 | "Ensure adequate protein intake and avoid low‐protein diets"(신장병용), 심한 신부전은 예외; "Modestly restrict sodium"; BW·BCS 기록 |
 | D: 이뇨제 증량, C 식이 모두 적용, 체액 저류 시 나트륨 추가 제한 | G | 6.6.3, 6.6.4 | "All of the dietary considerations for Stage C apply"; "further decrease dietary sodium intake" |
 | 집에서 체중·식욕·호흡수·심박수, 휴식 호흡수 증가가 가장 잘 예측, 숫자 기준 없음 | G | 6.5.3 | "home‐based extended care program"; "increases in resting respiratory rate above normal baseline has the best predictive value" |
 | EPIC 설계: 다기관 무작위·위약 대조·눈가림 | E | Abstract, Trial Design | "prospective multicenter, blinded, randomized, placebo‐controlled" |
-| EPIC 대상 기준, 360마리 | E | Abstract(Animals), Enrollment Criteria | 6세 이상, 4.1–15kg, ≥3/6, LA/Ao ≥1.6, LVIDDN ≥1.7, VHS >10.5, 다른 심장약 없음 |
+| EPIC 등록 기준, 360마리 등록·무작위 배정 | E | Abstract(Animals), Enrollment Criteria | 6세 이상, 4.1–15kg, ≥3/6, LA/Ao ≥1.6, LVIDDN ≥1.7, VHS >10.5, 다른 심장약 없음 |
 | 평가 지표 | E | Abstract(Methods) | "time to a composite of the onset of CHF, cardiac‐related death, or euthanasia" |
 | 1228일 대 766일, 위험비 0.64, 이상 반응 차이 없음 | E | Abstract(Results) | "1228 days… 766 days"; "Hazard ratio… 0.64"; "Adverse events were not different" |
 | 약 15개월, 상당한 임상적 이득 | E | Abstract(Conclusions) | "approximately 15 months represents substantial clinical benefit" |
@@ -60,3 +60,4 @@
 ## 독립 검수
 - 1차(새 에이전트): 일치 52 / 불일치 2 / 출처에 없음 2 / 열람 불가 0 → 4곳 수정(“세계 여러 지역에서” 추가, D 단계 식이 보완, “나이와의 연관이 가장 뚜렷” 삭제·교체, “임의로 끊지 않는다” 교체).
 - 2차(다른 새 에이전트): 일치 64 / 불일치 0 / 출처에 없음 1(7절 생활 조언, 사실 주장 아님) / 열람 불가 0. 선택 제안 2건(“가끔”, “가장 믿을 만하다”) 반영.
+- 외부 검수(GPT, PR #65 댓글 8046890864, 커밋 4faf7d0): 불일치 2건 → 수정. (1) C 단계 저단백 식단 회피에 '심한 신부전 동반 시 예외'를 G 6.5.4대로 명시. (2) EPIC 360마리를 '기준을 모두 충족한 개'가 아니라 '등록·무작위 배정 수'로 표현. ITT·PP 분석 수(359·354)는 작성자가 원문으로 직접 확인하지 않아 본문에 넣지 않음.
