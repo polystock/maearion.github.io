@@ -19,7 +19,7 @@
 | 본문 문장(또는 수치) | 출처 | 원문 위치 | 원문 요지 |
 |---|---|---|---|
 | 미국에서 중년·노령 고양이에게 가장 흔한 내분비 질환 | A | Feline hyperthyroidism: an overview | "FHT is the most common endocrine disorder in middle-aged or older cats in the US" |
-| 10세 이상의 최대 10% | A | 같은 절 | "prevalence is up to 10% of cats older than 10 years" |
+| 10세가 넘은 고양이의 최대 10% | A | 같은 절 | "prevalence is up to 10% of cats older than 10 years" (Summary Points는 ">10 years of age") |
 | 세계 노령묘의 1.5~11.4% | A | 같은 절 | "diagnosed in 1.5–11.4% of older cats around the world" |
 | 전형적 환자는 8세 초과 | A | Signalment, history and physical examination | "a patient that is greater than 8 years of age" |
 | 샴·버마 위험 낮음 | A | overview | "Siamese and Burmese breeds had a decreased risk" |
@@ -82,6 +82,11 @@
 ## 2차 검수 뒤 지운 문장 (절차 6단계: 2차 뒤 남은 문장은 삭제)
 - "갑상선기능항진증으로 확인된 고양이는 2,276마리로, 전체의 2.38%였다. 10세 이상만 보면 8.66%였다." — "확인된"이 기록상 진단 기준보다 강함(불일치). 10세 이상 약 8.7%는 lead·list_summary에 "진단돼 있었다/진단됐다"로 남음(1·2차 모두 일치).
 - 콜아웃 "연구진은 기록 자료라 일부 항목이 잘못 분류됐을 수 있다고 적는다." — 원문은 품종 오분류만 언급(불일치).
+
+## 외부 검수(PR #69 댓글 8164993242) 뒤 고친 것 — 지적을 근거로 삼지 않고 원문을 다시 열어 확인(2026-12-29, PMC11132203 본문)
+- 미국 유병률 분모: "10세 이상" → "10세가 넘은". 원문 Overview "up to 10% of cats older than 10 years".
+- 감량 시 1주 재검 예외 추가(§7 두 곳, FAQ3). 원문 Medical therapy "If T4 drops below the lower end of the reference interval, the methimazole dosage should be reduced" … "the T4 and renal parameters rechecked in 1 week." 용량 수치(1.25–2.5 mg/일)는 계속 쓰지 않음. 일반 용량 변경은 "보통 2~4주"(Monitoring "Subsequent testing occurs 2–4 weeks after any change in dose.").
+- 4~6개월 간격의 조건을 FAQ3·§9에도 "안정되고 합병증이 없으면"으로 맞추고, 동반 질환 문장 추가. 원문 Monitoring "Stable, uncomplicated hyperthyroid cats are then monitored every 4–6 months"; "Cats with concurrent disease may require other laboratory testing or imaging at a different monitoring interval."
 
 ## 쓰지 않은 것
 - 메티마졸 시작 용량(1.25–2.5 mg q12h), 증량 폭, 10 mg/일 초과 시 복약 확인: 용량 비서술 원칙.
