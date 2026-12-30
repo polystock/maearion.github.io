@@ -98,6 +98,23 @@
 - 예후 콜아웃의 "사망 원인을 가리지 않은 수치다" 삭제(2차 검수 열람 불가로 남음. 1차 검수는 일치).
 - 남은 항목: Mattin 인용의 학술지명·DOI 미확인(저장소 기록은 "Veterinary Microbiology"로 표기, 권·호·쪽 174(14):349). 학술지명을 적지 않았다.
 
+## 외부 검수(GPT, 79434b2) 뒤 고친 것 — 작성자가 원문을 다시 열어 확인한 내용만 반영
+| 본문 문장 | 출처 | 원문 위치 | 원문 요지 |
+|---|---|---|---|
+| 당뇨병 정의에 "조직의 인슐린 감수성 저하, 또는 둘 다" 추가(lead·§1) | A | Introduction | "Diabetes mellitus is a syndrome associated with protracted hyperglycemia due to loss or dysfunction of insulin secretion by pancreatic beta cells, diminished insulin sensitivity in tissues, or both." |
+| 고양이 베타세포 손실 원인에 췌도 아밀로이드 침착, 만성 림프형질세포성 췌장염 추가 | A | Introduction | "In the cat, loss or dysfunction of beta cells is the result of insulin resistance, islet amyloidosis, or chronic lymphoplasmacytic pancreatitis." |
+| 개 식이: "잘 먹어서 먹는 양이 일정한" 조건 추가 | A | Dietary Therapy Goals and Management | "...is fed at consistent times in consistent amounts, and is palatable in order to achieve predictable and consistent intake." |
+| 다른 병이 있으면 식이 조정 | A | 같은 절 | "Dietary recommendations for both dogs and cats should be adjusted if concurrent diseases are present (e.g., chronic kidney disease, pancreatitis, intestinal disease)." |
+| 80mg/dL 아래로 내려가 감량 시 다음 주사 뒤 혈당 곡선(§7·FAQ4) | A | Insulin Adjustments if the Nadir Is <80 mg/dL | "A BGC should be obtained after the next dose to ensure hypoglycemia does not recur." |
+| 저혈당 대처: 5분 안 반응 시에만 급여, 병원 이동은 별도 문장(§8·FAQ3) | A | Troubleshooting and Follow-up Action | "Feed if there is a response within 5 min. Take the pet to a veterinarian." (원문 문장 구분 그대로) |
+
+| 저혈당 신호 "비틀거림" → "걸음걸이 이상"(재검수 지적) | A | Troubleshooting and Follow-up Action | "abnormal gait" |
+| ISFM "잘 관리할 수 있다" → "혈당 조절이 나아질 수 있다"(재검수 지적) | I | Abstract | "glycaemic control may be improved" |
+
+재검수(새 에이전트, 수정본): 55건 중 일치 52, 불일치 2(위 두 줄로 수정), 열람 불가 1(고양이 신장 역치 250–300mg/dL — 1·2차 검수에서 원문 인용으로 일치 확인).
+
+남은 항목: Mattin 학술지명·DOI — 외부 검수는 발행사 페이지에서 Veterinary Record, doi:10.1136/vr.101950을 확인했다고 적었으나, 작성자 쪽 열람(Wiley)은 권한 시간 초과로 실패. 다른 AI의 답은 근거로 쓰지 않으므로 반영하지 않음. AAHA 쪽수 1–21은 JAAHA 기사 페이지 "Page Range: 1 – 21"에서 재확인(2022 개정 PDF는 다른 판).
+
 ## 쓰지 않은 것(요약으로만 확인)
 - ISFM 관해 정의(인슐린 없이 2~4주), 관해 뒤 재발 감시, 저혈당 시 꿀·포도당, 집 혈당 측정이 "선호 방법"이라는 문장, 고단백 문구.
 - O'Neill 고찰의 한계 목록, 7kg 이상 체중 구간 오즈비.
