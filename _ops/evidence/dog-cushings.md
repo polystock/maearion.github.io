@@ -12,7 +12,8 @@
 | F | FDA Consumer Update "Treating Cushing's Disease in Dogs" (Content current as of 06/28/2023) | fda.gov | 전문 원문 인용 |
 | O | O'Neill 등 2016, Epidemiology of hyperadrenocorticism among 210,824 dogs…, JSAP 57(7):365–373, doi:10.1111/jsap.12523 | RVC 저장소 저자 원고(OutputFile/1396544), 서지(output/1396535) | 전문(두 번에 나눠) 원문 인용. Wiley 출판본은 미열람 |
 | — | Bugbee 등 2023 AAHA Selected Endocrinopathies 지침, 개 고코르티솔혈증 하위 4쪽·표 2~4 PDF | aaha.org | **미열람**(하위 페이지 열람 권한 요청 시간 초과, 표지만 열람). 본문에 쓰지 않음 |
-| — | Vetoryl 보호자 안내서 | animaldrugsatfda | **미열람**(받은 문서 915번은 vetsulin 안내서였음). 본문에 쓰지 않음 |
+| L | Dog Owner Information About VETORYL® Capsules (trilostane), Rev. January 2019, Dechra Ltd | animaldrugsatfda downloadLabeling/914 (PDF) | 외부 검수(C117) 뒤 열람. 부작용·투약 절 원문 인용. (915번은 vetsulin 안내서라 쓰지 않음) |
+| — | DailyMed Vetoryl 캡슐 라벨 | dailymed.nlm.nih.gov | **미열람**(열람 권한 요청 시간 초과). 본문에 쓰지 않음 |
 
 서지 메모(O): 95% 신뢰구간 상한이 초록·뉴스 0.31, 결과 0.30으로 원문 안에서 다르다. 본문은 초록 값(0.25~0.31)을 썼다. 제목은 UK, 결과는 잉글랜드 119곳 → 본문은 "잉글랜드 1차 동물병원 119곳".
 
@@ -48,7 +49,7 @@
 | 흔한 부작용, 심각한 부작용(부신 파괴 → 사망 가능) | F | 같은 절 | "poor or reduced appetite, vomiting, lack of energy, diarrhea, and weakness"; "bloody diarrhea, collapse, severe sodium/potassium imbalance" |
 | 부작용 의심 시 바로 연락 | F | 같은 절 | "call your veterinarian right away" |
 | Anipryl: 뇌하수체 종양 일부만 | F | 같은 절 | "only to treat certain cases caused by a pituitary tumor" |
-| 수술: 뇌하수체 수술 널리 시행 안 되고 위험; 전이 없는 부신 종양 제거가 유일한 완치 | F | 같은 절 | |
+| 수술: 뇌하수체 수술은 널리 쓸 수 있는 방법이 아님; 전이 없는 부신 종양 제거가 유일한 완치 | F | 같은 절 | "surgery is not a widely available option" (1차 검수 후 "위험" 삭제) |
 | 첫 몇 달 잦은 혈액검사·진찰; 용량 주기적 조정 | F | 같은 절 | "Frequent blood tests and veterinary checkups are usually required in the first few months" |
 | 대개 평생, 약으로 관리 | F | 같은 절 | "typically a lifelong condition, the disease usually can be managed with medications" |
 | 2009-09-01~2014-08-31, 잉글랜드 119곳, 210,824마리, VetCompass | O | Materials and methods, Results | "210,824 dogs attending 119 clinics in England" |
@@ -72,10 +73,27 @@
 - "증상이 있을 때만" → "증상이 있을 때"(합의문 검사 적응증에 증상 외 항목도 있다는 지적). 리드·3절·FAQ·요약문 수정.
 - "증상과 검사 이상이 없으면 가능성이 크게 낮아진다" 문장 삭제(합의문은 표 1 증상과 표 2 검사 이상의 무게를 다르게 둠).
 - 뇌하수체 수술: "위험하며" 삭제, "널리 쓸 수 있는 방법이 아니며"로(FDA: "not a widely available option").
-- 심각한 부작용에 "드물게" 추가(FDA "occasionally").
+- 심각한 부작용에 빈도 표현 추가(FDA "Occasionally"). 재검수에서 "드물게"는 과소 표현이라 "가끔"으로 바꿈.
 - O 권·호·쪽(57(7):365–373)은 저자 원고에 없음 → 저장소 서지 기록(output/1396535, 작성자가 열람: "Volume 57", "Issue 7", "Pages 365-373") 링크를 참고 문헌에 추가.
 
 ## 2차 독립 검수 결과 (2027-01-01, 새 에이전트)
 결과: 불일치 0건, 출처에 없음 0건, 열람 불가 0건.
 - 주의 반영: 진단 나이 중앙값 문장에서 "191마리" 삭제(원문 문장에 n 명시 없음). 사례 정의에서 "수의사가" 삭제(원문: "final diagnosis … recorded in the EPR").
 - 반영하지 않은 주의: CI 상한 0.31/0.30 원문 내부 차이(서지 메모에 기록), 지속성 고혈압 단독은 패널 합의 없음(본문은 원문 문장 "results and blood pressure measurement by themselves are not indications to test" 그대로).
+
+## 외부 검수(PR #71 댓글, GPT) 반영 (2027-01-01)
+지적 C117: §6 "용량을 바꾸거나 끊기 전에 주치의와 상의한다"가 Vetoryl 보호자 안내서의 "부작용 의심 시 투약 중단·즉시 연락"과 충돌. 작성자가 L을 직접 열어 확인함.
+
+| 본문 문장 | 출처 | 원문 위치 | 원문 요지 |
+|---|---|---|---|
+| 약 때문에 문제·부작용이 생겼다고 생각되면 투약을 멈추고 즉시 수의사에게 연락(§4 callout, §6, FAQ4, note) | L | What are the possible side effects… | "It is important to stop therapy and contact your veterinarian immediately if you think your dog has a medical problem or side effect from VETORYL Capsule therapy." |
+| 부작용 신호: 기운 없음, 설사·묽은 변, 구토, 먹지 않음, 쇠약·쓰러짐 | L | 같은 절 | "Depression, lethargy or decrease in activity"; "Vomiting"; "Stops eating or loses all interest in food"; "Weakness and collapse" |
+| 캡슐을 음식과 함께 | L | What should I know about giving… | "Administer capsules with food." |
+| 개정 2019년 1월 | L | 문서 끝 | "Rev. January 2019" |
+
+수정: §4 callout에 L 문장 추가, §6 부작용 항목에 "투약을 멈추고 바로 병원에 알린다", 용량 항목을 "부작용이 의심될 때가 아니라면"으로 한정, FAQ4(양쪽)·note에 같은 예외 추가, 참고 문헌 4 추가.
+| 부작용 의심 때가 아니면 수의사 지시대로 먹임; 끊거나 지시대로 안 먹이면 코르티솔 과잉·증상 재발 가능(§6) | L | What should I know about giving… / What kind of results can I expect… | "VETORYL Capsules should be given according to your veterinarian's instructions."; "If VETORYL Capsules are discontinued or not given as directed, excess cortisol production can resume and the signs of hyperadrenocorticism can return." |
+
+수정 후 새 에이전트 재검수(§4·§6·FAQ4·note·참고 문헌 4 대상): 불일치 2건("드물게" ↔ FDA "Occasionally", callout·FAQ 양쪽) → "가끔"으로 수정. 출처에 없음 1건("용량을 바꾸거나 끊기 전에 상의") → L의 원문 두 문장으로 바꿈. 열람 불가 0건.
+
+최종 재검수(새 에이전트, 수정 문장 14건): 불일치 0건, 출처에 없음 0건, 열람 불가 0건.
