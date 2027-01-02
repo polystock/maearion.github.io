@@ -26,6 +26,7 @@
 - 1차 독립 검수 반영: "흡수되지 않은 유당이 대장에서 미생물 증식을 높였다" 문장 삭제(연구진은 설사가 아니라 조단백 소화율 저하를 설명하는 데 쓴 해석). "성묘" → "거의 다 자란 고양이". 3절 끝 두 자료 비교 문장을 WSAVA가 적은 범위(유당불내증, 피하라)로 낮춤. "주더라도 간식으로 보고 계산" 편집 권고 문장 삭제(4절·FAQ).
 - 2차 독립 검수 반영: FAQ3의 "우유를 끊고 … 동물병원에 연락" 문장 삭제(출처 없음, 안전 안내는 note에 둠). "우유는 고양이에게 필요한 음식이 아니며", "고양이에게 우유가 꼭 필요하다는 근거는 없고" 삭제(S3의 "not essential"은 시판 고양이용 우유에 대한 말). S3 입장을 축소했다는 지적에 따라 S3의 "Most weaned cats are lactose tolerant enough to drink milk"를 lead·description·3절·5절에 반영(2차 검수 #30에서 원문 확인된 문장). S3의 "3.5kg 고양이 하루 100ml"는 Kienzle 1993 원문 미확인이라 계속 제외. lead "근거와 맞지 않는다" → "지침과 맞지 않는다".
 - 외부 검수(GPT, 2027-01-02) 반영: 근거표 식단 서술 정정(Expt 1은 소·양고기 기본식), 원문 위치 3곳 보정. 원고 변경 없음. Kienzle 1993은 외부 검수가 초록만 확인 — 전문 미확인, 2차 인용 수치는 계속 미수록.
+- 외부 검수 보완 권고 반영(본문 수정): "젖을 뗀 뒤 줄어든다" → "자라면서 줄어든다"(S1 71–109일 관찰 + S1이 인용한 Hore & Messer 4–7주); "대부분 견딘다"에 "소량" 조건 추가(S3 p.1 "able to digest a small amount of milk", p.2 "can drink a small amount of regular milk") 및 "양의 문제"(S3 "it's just a matter of quantity"); FAQ3에 행동 안내 추가(S3 설사=불내성 + S2 피하라, 병원 연락은 편집 안내로 note와 연결). 4차 독립 검수 0건, 지적에 따라 "젖을 뗀 직후" → "젖을 뗀 지 몇 주 된(생후 71~109일)".
 
 ## 본문 문장별 근거
 
@@ -52,3 +53,5 @@
 | 같은 자료: 시판 성묘용 우유는 유당을 뺀 우유이며 대부분의 고양이에게 필수는 아님 | S3 | p.2 | "Adult cat milk sold in the shops is only lactose-free milk ... not essential for most cats" |
 | 같은 자료: 우유는 열량을 더해 과체중을 부추김 | S3 | p.3 | "increases their caloric consumption and favors overweight" |
 | 젖을 뗀 고양이 대부분이 우유를 마실 만큼 유당을 견딘다고 봄 | S3 | p.4 "In short!" | "Most weaned cats are lactose tolerant enough to drink milk and do not require specific 'cat milk'." |
+| 젖을 뗀 고양이도 소량의 우유는 소화할 수 있음 | S3 | p.1 Keep in mind; p.2 | "the cat is then able to digest a small amount of milk"; "most cats, who can drink a small amount of regular milk" |
+| 견디는 정도는 양의 문제 | S3 | p.2 | "All cats are lactose intolerant, it's just a matter of quantity!" |
