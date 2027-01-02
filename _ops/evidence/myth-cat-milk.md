@@ -25,20 +25,21 @@
 ## 검수 후 삭제·수정
 - 1차 독립 검수 반영: "흡수되지 않은 유당이 대장에서 미생물 증식을 높였다" 문장 삭제(연구진은 설사가 아니라 조단백 소화율 저하를 설명하는 데 쓴 해석). "성묘" → "거의 다 자란 고양이". 3절 끝 두 자료 비교 문장을 WSAVA가 적은 범위(유당불내증, 피하라)로 낮춤. "주더라도 간식으로 보고 계산" 편집 권고 문장 삭제(4절·FAQ).
 - 2차 독립 검수 반영: FAQ3의 "우유를 끊고 … 동물병원에 연락" 문장 삭제(출처 없음, 안전 안내는 note에 둠). "우유는 고양이에게 필요한 음식이 아니며", "고양이에게 우유가 꼭 필요하다는 근거는 없고" 삭제(S3의 "not essential"은 시판 고양이용 우유에 대한 말). S3 입장을 축소했다는 지적에 따라 S3의 "Most weaned cats are lactose tolerant enough to drink milk"를 lead·description·3절·5절에 반영(2차 검수 #30에서 원문 확인된 문장). S3의 "3.5kg 고양이 하루 100ml"는 Kienzle 1993 원문 미확인이라 계속 제외. lead "근거와 맞지 않는다" → "지침과 맞지 않는다".
+- 외부 검수(GPT, 2027-01-02) 반영: 근거표 식단 서술 정정(Expt 1은 소·양고기 기본식), 원문 위치 3곳 보정. 원고 변경 없음. Kienzle 1993은 외부 검수가 초록만 확인 — 전문 미확인, 2차 인용 수치는 계속 미수록.
 
 ## 본문 문장별 근거
 
 | 본문 문장(또는 수치) | 출처 | 원문 위치 | 원문 해당 내용 요지 |
 |---|---|---|---|
 | 젖을 뗀 새끼 고양이에서 장의 젖당분해효소(β-갈락토시데이스) 활성이 나이가 들며 줄었다(생후 71~109일; 요약은 71–106 d, 본문 회귀 범위 71–109 d를 따름) | S1 | Abstract 7; Results Expt 3 (p.371–372) | "Intestinal β-galactosidase activity decreased with age in kittens (71-106 d)"; 71–109 d에서 r = −0.74, −0.73 |
-| 먹이에 유당을 넣어도 감소 속도에 유의한 차이가 없었다 | S1 | Results Expt 3 (p.372) | "The inclusion of lactose in the diet had no significant effect on the rate of decrease" |
+| 먹이에 유당을 넣어도 감소 속도에 유의한 차이가 없었다 | S1 | Discussion (p.372) | "The inclusion of lactose in the diet had no significant effect on the rate of decrease" |
 | 실험 새끼 고양이는 8주령에 젖을 뗀 14마리 | S1 | Methods, Animals, Expt 3 (p.367) | "Fourteen short-haired kittens weaned at 8 weeks of age" |
 | 선행 연구(1968)를 인용해 생후 약 4~7주에 급격히 감소한다고 적었다 | S1 | Discussion (p.372) | Hore & Messer(1968) 인용: "a sharp decrease in β-galactosidase activity occurs at approximately 4-7 weeks" |
 | 거의 다 자란 고양이 6마리에게 유당 섞은 먹이 → 변이 매우 묽고 때때로 설사 (원문 "nearly mature", 평균 3.4kg) | S1 | Methods Expt 1 (p.367); Results Expt 1 (p.369) | 6 adult cats; "Cats given the lactose-containing diet had very moist faeces and at times diarrhoea." |
 | 초록은 "일부 고양이"에서 설사라고 적음 | S1 | Abstract 5 | "The inclusion of lactose caused diarrhoea in some cats" |
 | 예비 실험에서 유당을 더 많이 넣었을 때는 모든 고양이가 설사 | S1 | Results Expt 1 (p.369) | "higher levels of lactose were included in the diet than in this experiment, all cats had diarrhoea" |
-| 장 점막 젖당분해효소 활성에 개체 차가 커서 설사 여부가 고양이마다 다르다고 봄 | S1 | Discussion (p.371) | "considerable 'between-animal' variation occurs in the lactase activity of the intestinal mucosa" |
-| 연구는 우유가 아니라 고기 먹이에 유당을 섞은 실험 | S1 | Methods, Diets | 소·양·말고기 기본식에 유당 혼합 |
+| 장 점막 젖당분해효소 활성에 개체 차가 커서 설사 여부가 고양이마다 다르다고 봄 | S1 | Discussion (p.372) | "considerable 'between-animal' variation occurs in the lactase activity of the intestinal mucosa" |
+| 연구는 우유가 아니라 고기 먹이에 유당을 섞은 실험 | S1 | Methods, Diets, Expt 1 (p.366) | Expt 1: 소고기·양고기 기본식에 유당 첨가(1:7 w/w). 말고기 기본식은 Expt 2(전분 실험), Expt 3은 소고기 기본식 |
 | WSAVA 안내문은 우유·유제품을 안전하지 않은 간식(독성 식품 성분) 목록에 넣음 | S2 | p.2 "Unsafe treats" | "Milk and dairy products*" |
 | 많은 고양이가 유당불내증이므로 피하라 | S2 | p.2 각주 | "*many cats are lactose intolerant, therefore consumption of these products should be avoided." |
 | 같은 안내문 열량 표에 반탈지 우유 59ml 27kcal | S2 | p.3 표 | "Semi skimmed cow's milk | 2 fl oz / 59ml | 27" |
@@ -46,7 +47,7 @@
 | 간식은 하루 열량의 10% 이하 | S2 | p.1–2 | "Treats should make up no more than 10% of a cat's daily calorie intake." |
 | 표의 음식 하나만으로 간식 한도를 넘을 수 있다 | S2 | p.3 | "could exceed their maximum recommended daily calorie intake from treats" |
 | 프랑스 VetAgro Sup 동물복지 연구단(수의영양학자) 자료: 견디는 성묘는 마실 수 있고 물에 희석하는 편이 낫다 | S3 | p.1 답변 | "Adult cats that tolerate it can drink it, preferably diluted in water!" |
-| 같은 자료: 우유를 마시고 설사하면 견디지 못하는 것 | S3 | p.2 | "If your cat has diarrhea when drinking milk, it means that it does not tolerate it." |
+| 같은 자료: 우유를 마시고 설사하면 견디지 못하는 것 | S3 | PDF p.3 | "If your cat has diarrhea when drinking milk, it means that it does not tolerate it." |
 | 같은 자료: 젖을 떼지 않은 새끼 고양이에게 소젖은 열량·단백질·지방·구리·철이 부족, 고양이용 분유를 써야 | S3 | p.3 "What about unweaned kittens?" | "Cow's milk is not at all rich enough in calories, protein, fat, copper and iron for a kitten. It should therefore be avoided in favor of cat formula." |
 | 같은 자료: 시판 성묘용 우유는 유당을 뺀 우유이며 대부분의 고양이에게 필수는 아님 | S3 | p.2 | "Adult cat milk sold in the shops is only lactose-free milk ... not essential for most cats" |
 | 같은 자료: 우유는 열량을 더해 과체중을 부추김 | S3 | p.3 | "increases their caloric consumption and favors overweight" |
