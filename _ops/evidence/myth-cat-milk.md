@@ -11,6 +11,8 @@
 | S1 | Morris JG, Trudell J, Pencovic T. Carbohydrate digestion by the domestic cat (Felis catus). Br J Nutr 1977;37:365–373. doi:10.1079/BJN19770040 | cambridge.org PDF(전문) | 원문 열람(전문) |
 | S2 | WSAVA. Feeding treats to your cat (v2). 작성자·작성일 표기 없음(URL 경로 2024/06) | wsava.org/wp-content/uploads/2024/06/Feeding-treats-to-your-cat-v2.pdf | 원문 열람 |
 | S3 | Devaux C (Chaire bien-être animal, VetAgro Sup). Cats can drink cow's milk, TRUE or FALSE? 2021-11 (웹 수정 2024-09-05). doi:10.5281/zenodo.13693594 | chaire-bea.vetagro-sup.fr PDF·웹 페이지 | 원문 열람 |
+| S5 | VCA Animal Hospitals. Diarrhea in Cats (last updated 2026-07-03) | vcahospitals.com/know-your-pet/diarrhea-in-cats | 원문 열람(본문은 WebFetch 요약으로 확인, GPT 외부 검수도 별도 확인) |
+| S6 | VCA Animal Hospitals. Feeding Orphaned Kittens (last updated 2025-02-04) | vcahospitals.com/know-your-pet/feeding-orphaned-kittens | 원문 열람(같은 조건) |
 | S4 | Verbrugghe A, Hesta M. Cats and Carbohydrates: The Carnivore Fantasy? Vet Sci 2017;4(4):55. doi:10.3390/vetsci4040055 | PMC5753635 | 원문 열람(8.5절까지) |
 
 ## 미열람·미사용(본문에 쓰지 않음)
@@ -27,6 +29,8 @@
 - 2차 독립 검수 반영: FAQ3의 "우유를 끊고 … 동물병원에 연락" 문장 삭제(출처 없음, 안전 안내는 note에 둠). "우유는 고양이에게 필요한 음식이 아니며", "고양이에게 우유가 꼭 필요하다는 근거는 없고" 삭제(S3의 "not essential"은 시판 고양이용 우유에 대한 말). S3 입장을 축소했다는 지적에 따라 S3의 "Most weaned cats are lactose tolerant enough to drink milk"를 lead·description·3절·5절에 반영(2차 검수 #30에서 원문 확인된 문장). S3의 "3.5kg 고양이 하루 100ml"는 Kienzle 1993 원문 미확인이라 계속 제외. lead "근거와 맞지 않는다" → "지침과 맞지 않는다".
 - 외부 검수(GPT, 2027-01-02) 반영: 근거표 식단 서술 정정(Expt 1은 소·양고기 기본식), 원문 위치 3곳 보정. 원고 변경 없음. Kienzle 1993은 외부 검수가 초록만 확인 — 전문 미확인, 2차 인용 수치는 계속 미수록.
 - 외부 검수 보완 권고 반영(본문 수정): "젖을 뗀 뒤 줄어든다" → "자라면서 줄어든다"(S1 71–109일 관찰 + S1이 인용한 Hore & Messer 4–7주); "대부분 견딘다"에 "소량" 조건 추가(S3 p.1 "able to digest a small amount of milk", p.2 "can drink a small amount of regular milk") 및 "양의 문제"(S3 "it's just a matter of quantity"); FAQ3에 행동 안내 추가(S3 설사=불내성 + S2 피하라, 병원 연락은 편집 안내로 note와 연결). 4차 독립 검수 0건, 지적에 따라 "젖을 뗀 직후" → "젖을 뗀 지 몇 주 된(생후 71~109일)".
+- GPT 재검수 비차단 보완 반영(사용자 지시): 근거표 '양의 문제' 위치 p.2 → PDF p.3. 안전 안내(FAQ3·note)를 S5에 연결하고 문구를 S5 범위로 맞춤("이틀 넘게", 피, 구토, 기운 없음, 식욕 없음). 4절 새끼 고양이 항목에 S6 문장 추가. og_description "1차 자료" → "논문과 기관 원문". 어미 없는 새끼 급여를 수의사와 정하라는 note는 편집 안전 안내로 유지(S6은 튜브 급여 시 수의사 도움만 언급).
+- 5차 독립 검수 0건. 지적에 따라 FAQ3·note의 긴급도를 S5 원문대로 나눔(이틀 넘게 → 상의, 피·구토·기운 없음·식욕 없음 → "as soon as possible").
 
 ## 본문 문장별 근거
 
@@ -54,4 +58,6 @@
 | 같은 자료: 우유는 열량을 더해 과체중을 부추김 | S3 | p.3 | "increases their caloric consumption and favors overweight" |
 | 젖을 뗀 고양이 대부분이 우유를 마실 만큼 유당을 견딘다고 봄 | S3 | p.4 "In short!" | "Most weaned cats are lactose tolerant enough to drink milk and do not require specific 'cat milk'." |
 | 젖을 뗀 고양이도 소량의 우유는 소화할 수 있음 | S3 | p.1 Keep in mind; p.2 | "the cat is then able to digest a small amount of milk"; "most cats, who can drink a small amount of regular milk" |
-| 견디는 정도는 양의 문제 | S3 | p.2 | "All cats are lactose intolerant, it's just a matter of quantity!" |
+| 견디는 정도는 양의 문제 | S3 | PDF p.3 | "All cats are lactose intolerant, it's just a matter of quantity!" |
+| 묽은 변이 이틀 넘게 이어지거나, 피가 섞이거나, 구토·기운 없음·식욕 없음이 있으면 동물병원 연락 (FAQ3·note) | S5 | How can I tell…; How serious is diarrhea in cats? | "If frequent liquid or semi-liquid stools persist for more than two days, you should consult your veterinarian."; severe, bloody diarrhea or generalized signs (Weakness, Vomiting, Loss of appetite 등) → "seek medical attention as soon as possible" |
+| 시판 새끼 고양이용 분유가 소젖·집에서 만든 혼합물보다 낫다 | S6 | What do orphaned kittens need for proper nutrition? | "Commercial kitten milk replacers are recommended as they are superior to cow's milk and homemade mixtures." |
