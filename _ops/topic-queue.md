@@ -75,3 +75,18 @@
 - myth-dog-guilty-look | myths | "개는 잘못을 알고 미안한 표정을 짓는다"는 사실인가
 - dog-barking | behavior | 강아지가 계속 짖는 이유와 대처
 - cat-scratching | behavior | 고양이 스크래칭 — 왜 긁고, 어떻게 돌리나
+
+추가 (2027-01-02, 분류 페이지 예고분 소진 — 기존 문서와 겹치지 않는 소비자 관심 주제. 지침·공개 원문이 있는 주제 위주)
+
+- cat-upper-respiratory | health | 고양이 "감기" — 허피스·칼리시 바이러스 상부호흡기 감염
+- myth-anesthesia-free-scaling | myths | "무마취 스케일링이면 충분하다"는 사실인가
+- dog-vomiting | health | 강아지가 토할 때 — 지켜봐도 될 때와 병원 갈 때
+- pet-spay-neuter-timing | care | 중성화 시기 — 나이·몸집에 따라 달라지는 연구 결과
+- cat-fip | health | 고양이 전염성 복막염(FIP) — 증상, 진단, 치료 현황
+- cat-obesity | nutrition | 고양이 비만 — 체형 점수와 안전한 감량
+- myth-dog-tail-wagging | myths | "꼬리를 흔들면 반가운 것이다"는 사실인가
+- dog-atopic-dermatitis | health | 개 아토피 피부염 — 진단과 관리
+- dog-food-allergy | nutrition | 개 식이 알레르기 — 제거식 시험은 어떻게 하나
+- cat-dental-disease | health | 고양이 치아 질환 — 치아흡수성 병변과 구내염
+- dog-cataract | health | 강아지 눈이 하얘질 때 — 백내장과 핵경화증 구분
+- myth-cat-alone-fine | myths | "고양이는 혼자 둬도 괜찮다"는 사실인가
